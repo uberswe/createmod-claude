@@ -1,0 +1,19 @@
+{
+  "name": "createmod",
+  "description": "Search and reference Minecraft Create Mod schematics from CreateMod.com — read-only discovery tools plus skills for schematic search and the parametric ship/balloon/propeller generators.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Uberswe",
+    "url": "https://createmod.com"
+  },
+  "homepage": "https://createmod.com",
+  "repository": "https://github.com/uberswe/createmod-claude",
+  "license": "MIT",
+  "keywords": ["minecraft", "create-mod", "schematics", "mcp"],
+  "mcpServers": {
+    "createmod": {
+      "type": "http",
+      "url": "https://createmod.com/api/mcp"
+    }
+  }
+}

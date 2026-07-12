@@ -1,0 +1,14 @@
+{
+  "name": "createmod",
+  "owner": {
+    "name": "Uberswe",
+    "url": "https://createmod.com"
+  },
+  "plugins": [
+    {
+      "name": "createmod",
+      "source": "./",
+      "description": "Search and reference Minecraft Create Mod schematics from CreateMod.com — read-only discovery tools plus skills for schematic search and the parametric ship/balloon/propeller generators."
+    }
+  ]
+}
