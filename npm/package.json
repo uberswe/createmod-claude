@@ -1,0 +1,35 @@
+{
+  "name": "createmod-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for CreateMod.com — search and reference Minecraft Create Mod schematics. Stdio bridge to the remote server at https://createmod.com/api/mcp.",
+  "mcpName": "com.createmod/schematics",
+  "bin": {
+    "createmod-mcp": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "minecraft",
+    "create-mod",
+    "schematics",
+    "createmod"
+  ],
+  "author": "Uberswe (https://createmod.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uberswe/createmod-claude.git",
+    "directory": "npm"
+  },
+  "homepage": "https://createmod.com",
+  "dependencies": {
+    "mcp-remote": "^0.1.38"
+  }
+}

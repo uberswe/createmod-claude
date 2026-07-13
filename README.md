@@ -41,6 +41,14 @@ authentication required):
   Claude Desktop, or `claude mcp add --transport http createmod
   https://createmod.com/api/mcp` in Claude Code.
 
+## Other ways to get the server
+
+- **npm**: [`createmod-mcp`](https://www.npmjs.com/package/createmod-mcp) — a
+  stdio bridge for MCP clients without remote server support (see `npm/`).
+- **MCP Registry**: published as `com.createmod/schematics` on
+  [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/)
+  (see `server.json` and `PUBLISHING.md`).
+
 ## License
 
 MIT
